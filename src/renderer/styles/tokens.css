@@ -1,0 +1,75 @@
+:root {
+  --bg-primary: #141414;
+  --bg-secondary: #1b1b1b;
+  --bg-elevated: #232323;
+  --bg-card: #1d1d1d;
+  --bg-hover: #2b2b2b;
+
+  --accent-red: #e50914;
+  --accent-red-hover: #f40612;
+  --accent-red-dark: #b20710;
+  --accent-red-muted: rgba(229, 9, 20, 0.16);
+  --accent-red-border: rgba(229, 9, 20, 0.45);
+  --accent-red-glow: rgba(229, 9, 20, 0.38);
+
+  --card-min: 265px;
+  --carousel-min: 255px;
+  --carousel-max: 278px;
+  --poster-min: 175px;
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #b3b3b3;
+  --text-muted: #787878;
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  --font-sans: 'Segoe UI Variable Display', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #363636;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4e4e4e;
+}
